@@ -1,0 +1,16 @@
+{
+  "instance": "C24-S6-P10-seed31",
+  "csns_objective": 6273.712881210877,
+  "config": {
+    "n_cd": 2,
+    "n_ct": 2,
+    "n_cf": 1,
+    "itmax": 10,
+    "hmax": 4,
+    "gmax": 8,
+    "intensity": 10,
+    "parameter_search_repeats": 6,
+    "random_seed": 31
+  },
+  "milp": "skipped for larger instance"
+}

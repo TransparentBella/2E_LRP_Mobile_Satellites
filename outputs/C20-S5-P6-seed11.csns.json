@@ -1,0 +1,115 @@
+{
+  "instance_name": "C20-S5-P6-seed11",
+  "method": "CSNS",
+  "objective": 4858.975988380774,
+  "operating_cost": 4094.5405601009143,
+  "routing_cost": 764.4354282798598,
+  "open_cds": [
+    "S2",
+    "S3"
+  ],
+  "open_cps": [],
+  "used_ct": [
+    "CT1"
+  ],
+  "used_cf": [
+    "CF1-1",
+    "CF1-2",
+    "CF1-3",
+    "CF2-4"
+  ],
+  "ct_routes": [
+    {
+      "vehicle_id": "CT1",
+      "stops": [
+        "D1",
+        "S2",
+        "S3",
+        "D1"
+      ],
+      "load": 196.05515564095094,
+      "cost": 178.09281659147163
+    }
+  ],
+  "cf_routes": [
+    {
+      "vehicle_id": "CF1-1",
+      "stops": [
+        "S2",
+        "C14",
+        "C20",
+        "C5",
+        "C12",
+        "S2"
+      ],
+      "load": 50.92574286847355,
+      "cost": 135.83365639020477
+    },
+    {
+      "vehicle_id": "CF1-2",
+      "stops": [
+        "S2",
+        "C19",
+        "C11",
+        "C8",
+        "C10",
+        "C2",
+        "S2"
+      ],
+      "load": 38.45651405043168,
+      "cost": 132.1238333629204
+    },
+    {
+      "vehicle_id": "CF1-3",
+      "stops": [
+        "S2",
+        "C3",
+        "C16",
+        "C18",
+        "C7",
+        "C13",
+        "S2"
+      ],
+      "load": 53.51816528383694,
+      "cost": 166.84201243780439
+    },
+    {
+      "vehicle_id": "CF2-4",
+      "stops": [
+        "S3",
+        "C1",
+        "C9",
+        "C15",
+        "C4",
+        "C6",
+        "C17",
+        "S3"
+      ],
+      "load": 53.154733438208815,
+      "cost": 151.54310949745863
+    }
+  ],
+  "metrics": {
+    "iteration": 12,
+    "config": {
+      "n_cd": 2,
+      "n_ct": 2,
+      "n_cf": 4,
+      "itmax": 20,
+      "hmax": 5,
+      "gmax": 20,
+      "local_iterations": 40,
+      "parameter_search_repeats": 10,
+      "random_seed": 11
+    },
+    "paper_components": [
+      "FPS for CD selection",
+      "SNS-inspired route generation",
+      "selfinsert",
+      "selfswap",
+      "peerinsert",
+      "peerswap",
+      "k-means-style CP selection"
+    ]
+  }
+}

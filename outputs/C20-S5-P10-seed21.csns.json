@@ -1,0 +1,320 @@
+{
+  "instance_name": "C20-S5-P10-seed21",
+  "method": "CSNS",
+  "objective": 6289.527829578772,
+  "operating_cost": 5239.070053596551,
+  "routing_cost": 1050.4577759822214,
+  "open_cds": [
+    "S1",
+    "S3"
+  ],
+  "open_cps": [
+    "P9",
+    "P6"
+  ],
+  "used_ct": [
+    "CT1",
+    "CT2"
+  ],
+  "used_cf": [
+    "CF1",
+    "CF2"
+  ],
+  "ct_routes": [
+    {
+      "vehicle_id": "CT1",
+      "stops": [
+        "D1",
+        "S1",
+        "P9",
+        "P9",
+        "P9",
+        "P9",
+        "P9",
+        "D1"
+      ],
+      "load": 114.31565646594197,
+      "cost": 310.7139342252609
+    },
+    {
+      "vehicle_id": "CT2",
+      "stops": [
+        "D1",
+        "S3",
+        "P9",
+        "P6",
+        "P6",
+        "D1"
+      ],
+      "load": 72.5302237744099,
+      "cost": 264.39896853634946
+    }
+  ],
+  "cf_routes": [
+    {
+      "vehicle_id": "CF1",
+      "stops": [
+        "S1",
+        "C17",
+        "C1",
+        "P9",
+        "C9",
+        "C19",
+        "P9",
+        "C7",
+        "C11",
+        "P9",
+        "C14",
+        "C2",
+        "P9",
+        "C13",
+        "C10",
+        "P9",
+        "C6",
+        "C18",
+        "S1"
+      ],
+      "load": 114.31565646594197,
+      "cost": 307.38608473420436
+    },
+    {
+      "vehicle_id": "CF2",
+      "stops": [
+        "S3",
+        "C8",
+        "C15",
+        "P9",
+        "C3",
+        "C5",
+        "P6",
+        "C16",
+        "C12",
+        "P6",
+        "C20",
+        "C4",
+        "S3"
+      ],
+      "load": 72.5302237744099,
+      "cost": 167.9587884864068
+    }
+  ],
+  "metrics": {
+    "iteration": 5,
+    "config": {
+      "n_cd": 2,
+      "n_ct": 2,
+      "n_cf": 1,
+      "itmax": 10,
+      "hmax": 4,
+      "gmax": 8,
+      "intensity": 10,
+      "parameter_search_repeats": 6,
+      "random_seed": 21
+    },
+    "paper_components": [
+      "FPS for CD selection",
+      "SNS route generation",
+      "selfinsert",
+      "selfswap",
+      "peerinsert",
+      "peerswap",
+      "CD re-optimization",
+      "k-means CP selection",
+      "CT/CF synchronization schedule"
+    ],
+    "ct_demand_by_node": {
+      "S1": 22.485420342071503,
+      "P9": 113.28450358424963,
+      "S3": 16.728259984159216,
+      "P6": 34.34769632987151
+    },
+    "sync": {
+      "ct_wait_total": 44.11837773167889,
+      "cf_wait_total": 221.48571868665337,
+      "cf_sync": {
+        "CF1": {
+          "shared_nodes": [
+            "S1",
+            "P9",
+            "P9",
+            "P9",
+            "P9",
+            "P9"
+          ],
+          "segments": [
+            {
+              "from": "S1",
+              "to": "P9",
+              "customers": [
+                "C17",
+                "C1"
+              ],
+              "travel": 50.69275607098113,
+              "load": 22.485420342071503
+            },
+            {
+              "from": "P9",
+              "to": "P9",
+              "customers": [
+                "C9",
+                "C19"
+              ],
+              "travel": 103.84471163509971,
+              "load": 17.83082378694589
+            },
+            {
+              "from": "P9",
+              "to": "P9",
+              "customers": [
+                "C7",
+                "C11"
+              ],
+              "travel": 20.596589335270913,
+              "load": 20.667527944174054
+            },
+            {
+              "from": "P9",
+              "to": "P9",
+              "customers": [
+                "C14",
+                "C2"
+              ],
+              "travel": 47.11748501834528,
+              "load": 18.77869670721781
+            },
+            {
+              "from": "P9",
+              "to": "P9",
+              "customers": [
+                "C13",
+                "C10"
+              ],
+              "travel": 45.229171270777336,
+              "load": 16.551439444962
+            },
+            {
+              "from": "P9",
+              "to": "S1",
+              "customers": [
+                "C6",
+                "C18"
+              ],
+              "travel": 39.905371403730086,
+              "load": 18.001748240570723
+            }
+          ],
+          "cursor": 6,
+          "current_time": 194.37815636790344,
+          "cf_wait": 143.6854002969223,
+          "events": [
+            {
+              "node": "S1",
+              "arrival": 0.0,
+              "departure": 143.6854002969223
+            },
+            {
+              "node": "P9",
+              "arrival": 194.37815636790344,
+              "departure": 194.37815636790344
+            },
+            {
+              "node": "P9",
+              "arrival": 194.37815636790344,
+              "departure": 194.37815636790344
+            },
+            {
+              "node": "P9",
+              "arrival": 194.37815636790344,
+              "departure": 194.37815636790344
+            },
+            {
+              "node": "P9",
+              "arrival": 194.37815636790344,
+              "departure": 194.37815636790344
+            },
+            {
+              "node": "P9",
+              "arrival": 194.37815636790344,
+              "departure": 194.37815636790344
+            }
+          ]
+        },
+        "CF2": {
+          "shared_nodes": [
+            "S3",
+            "P9",
+            "P6",
+            "P6"
+          ],
+          "segments": [
+            {
+              "from": "S3",
+              "to": "P9",
+              "customers": [
+                "C8",
+                "C15"
+              ],
+              "travel": 67.17358377997931,
+              "load": 16.728259984159216
+            },
+            {
+              "from": "P9",
+              "to": "P6",
+              "customers": [
+                "C3",
+                "C5"
+              ],
+              "travel": 49.66215258705615,
+              "load": 21.45426746037917
+            },
+            {
+              "from": "P6",
+              "to": "P6",
+              "customers": [
+                "C16",
+                "C12"
+              ],
+              "travel": 27.736564110226333,
+              "load": 18.190971742625514
+            },
+            {
+              "from": "P6",
+              "to": "S3",
+              "customers": [
+                "C20",
+                "C4"
+              ],
+              "travel": 23.386488009145005,
+              "load": 16.156724587246
+            }
+          ],
+          "cursor": 4,
+          "current_time": 194.63605475676653,
+          "cf_wait": 77.80031838973107,
+          "events": [
+            {
+              "node": "S3",
+              "arrival": 0.0,
+              "departure": 77.80031838973107
+            },
+            {
+              "node": "P9",
+              "arrival": 144.97390216971039,
+              "departure": 144.97390216971039
+            },
+            {
+              "node": "P6",
+              "arrival": 194.63605475676653,
+              "departure": 194.63605475676653
+            },
+            {
+              "node": "P6",
+              "arrival": 194.63605475676653,
+              "departure": 194.63605475676653
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "instance_name": "C12-S4-P5-seed7",
+  "method": "CSNS",
+  "objective": 4339.520759919414,
+  "operating_cost": 3888.1610631092226,
+  "routing_cost": 451.3596968101913,
+  "open_cds": [
+    "S2",
+    "S4"
+  ],
+  "open_cps": [],
+  "used_ct": [
+    "CT1"
+  ],
+  "used_cf": [
+    "CF1-1",
+    "CF1-2",
+    "CF2-3"
+  ],
+  "ct_routes": [
+    {
+      "vehicle_id": "CT1",
+      "stops": [
+        "D1",
+        "S2",
+        "S4",
+        "D1"
+      ],
+      "load": 141.4511330449401,
+      "cost": 178.5369436243767
+    }
+  ],
+  "cf_routes": [
+    {
+      "vehicle_id": "CF1-1",
+      "stops": [
+        "S2",
+        "C12",
+        "C10",
+        "C5",
+        "S2"
+      ],
+      "load": 44.058170236429405,
+      "cost": 69.07312073768644
+    },
+    {
+      "vehicle_id": "CF1-2",
+      "stops": [
+        "S2",
+        "C4",
+        "C9",
+        "C2",
+        "C3",
+        "S2"
+      ],
+      "load": 54.19980044644835,
+      "cost": 108.94540915019587
+    },
+    {
+      "vehicle_id": "CF2-3",
+      "stops": [
+        "S4",
+        "C8",
+        "C6",
+        "C7",
+        "C1",
+        "C11",
+        "S4"
+      ],
+      "load": 43.19316236206237,
+      "cost": 94.80422329793223
+    }
+  ],
+  "metrics": {
+    "iteration": 6,
+    "config": {
+      "n_cd": 2,
+      "n_ct": 2,
+      "n_cf": 3,
+      "itmax": 20,
+      "hmax": 5,
+      "gmax": 20,
+      "local_iterations": 40,
+      "parameter_search_repeats": 10,
+      "random_seed": 7
+    },
+    "paper_components": [
+      "FPS for CD selection",
+      "SNS-inspired route generation",
+      "selfinsert",
+      "selfswap",
+      "peerinsert",
+      "peerswap",
+      "k-means-style CP selection"
+    ]
+  }
+}

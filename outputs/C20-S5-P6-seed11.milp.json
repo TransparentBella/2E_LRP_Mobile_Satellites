@@ -1,0 +1,19 @@
+{
+  "instance_name": "C20-S5-P6-seed11",
+  "method": "Gurobi-compact-MILP",
+  "objective": 145.23437248822572,
+  "operating_cost": 0.0,
+  "routing_cost": 145.23437248822572,
+  "open_cds": [],
+  "open_cps": [],
+  "used_ct": [],
+  "used_cf": [],
+  "ct_routes": [],
+  "cf_routes": [],
+  "metrics": {
+    "status": 2,
+    "mip_gap": 0.0,
+    "time_limit_seconds": 30,
+    "note": "Compact paper-structured MILP with documented interpretive choices."
+  }
+}

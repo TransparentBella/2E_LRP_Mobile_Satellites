@@ -1,0 +1,17 @@
+{
+  "instance": "C12-S4-P5-seed7",
+  "csns_objective": 4339.520759919414,
+  "milp_objective": 221.6638296811865,
+  "relative_gap_vs_csns": 0.9489197443808743,
+  "config": {
+    "n_cd": 2,
+    "n_ct": 2,
+    "n_cf": 3,
+    "itmax": 20,
+    "hmax": 5,
+    "gmax": 20,
+    "local_iterations": 40,
+    "parameter_search_repeats": 10,
+    "random_seed": 7
+  }
+}

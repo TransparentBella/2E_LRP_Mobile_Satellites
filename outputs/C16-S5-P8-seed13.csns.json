@@ -1,0 +1,264 @@
+{
+  "instance_name": "C16-S5-P8-seed13",
+  "method": "CSNS",
+  "objective": 5712.222103326744,
+  "operating_cost": 4851.985093294919,
+  "routing_cost": 860.2370100318245,
+  "open_cds": [
+    "S2",
+    "S5"
+  ],
+  "open_cps": [
+    "P5",
+    "P8"
+  ],
+  "used_ct": [
+    "CT1",
+    "CT2"
+  ],
+  "used_cf": [
+    "CF1",
+    "CF2"
+  ],
+  "ct_routes": [
+    {
+      "vehicle_id": "CT1",
+      "stops": [
+        "D1",
+        "S2",
+        "P5",
+        "P5",
+        "D1"
+      ],
+      "load": 62.960609486454494,
+      "cost": 244.17726499508254
+    },
+    {
+      "vehicle_id": "CT2",
+      "stops": [
+        "D1",
+        "S5",
+        "P8",
+        "P8",
+        "P5",
+        "D1"
+      ],
+      "load": 82.85884951810952,
+      "cost": 274.394032225342
+    }
+  ],
+  "cf_routes": [
+    {
+      "vehicle_id": "CF1",
+      "stops": [
+        "S2",
+        "C13",
+        "C16",
+        "P5",
+        "C4",
+        "C12",
+        "P5",
+        "C5",
+        "C9",
+        "C1",
+        "S2"
+      ],
+      "load": 62.960609486454494,
+      "cost": 137.52989858025512
+    },
+    {
+      "vehicle_id": "CF2",
+      "stops": [
+        "S5",
+        "C11",
+        "C15",
+        "P8",
+        "C6",
+        "C14",
+        "P8",
+        "C2",
+        "C8",
+        "P5",
+        "C7",
+        "C3",
+        "C10",
+        "S5"
+      ],
+      "load": 82.85884951810952,
+      "cost": 204.1358142311449
+    }
+  ],
+  "metrics": {
+    "iteration": 0,
+    "config": {
+      "n_cd": 2,
+      "n_ct": 2,
+      "n_cf": 1,
+      "itmax": 10,
+      "hmax": 4,
+      "gmax": 8,
+      "intensity": 10,
+      "parameter_search_repeats": 6,
+      "random_seed": 13
+    },
+    "paper_components": [
+      "FPS for CD selection",
+      "SNS route generation",
+      "selfinsert",
+      "selfswap",
+      "peerinsert",
+      "peerswap",
+      "CD re-optimization",
+      "k-means CP selection",
+      "CT/CF synchronization schedule"
+    ],
+    "ct_demand_by_node": {
+      "S2": 18.478734821709384,
+      "P5": 70.36768278812127,
+      "S5": 17.580450665299004,
+      "P8": 39.392590729434346
+    },
+    "sync": {
+      "ct_wait_total": 60.954604205285335,
+      "cf_wait_total": 243.10181293849035,
+      "cf_sync": {
+        "CF1": {
+          "shared_nodes": [
+            "S2",
+            "P5",
+            "P5"
+          ],
+          "segments": [
+            {
+              "from": "S2",
+              "to": "P5",
+              "customers": [
+                "C13",
+                "C16"
+              ],
+              "travel": 45.57641952270251,
+              "load": 18.478734821709384
+            },
+            {
+              "from": "P5",
+              "to": "P5",
+              "customers": [
+                "C4",
+                "C12"
+              ],
+              "travel": 20.419920755974033,
+              "load": 20.03490809315897
+            },
+            {
+              "from": "P5",
+              "to": "S2",
+              "customers": [
+                "C5",
+                "C9",
+                "C1"
+              ],
+              "travel": 71.53355830157858,
+              "load": 24.446966571586138
+            }
+          ],
+          "cursor": 3,
+          "current_time": 154.6676085391998,
+          "cf_wait": 109.09118901649728,
+          "events": [
+            {
+              "node": "S2",
+              "arrival": 0.0,
+              "departure": 109.09118901649728
+            },
+            {
+              "node": "P5",
+              "arrival": 154.6676085391998,
+              "departure": 154.6676085391998
+            },
+            {
+              "node": "P5",
+              "arrival": 154.6676085391998,
+              "departure": 154.6676085391998
+            }
+          ]
+        },
+        "CF2": {
+          "shared_nodes": [
+            "S5",
+            "P8",
+            "P8",
+            "P5"
+          ],
+          "segments": [
+            {
+              "from": "S5",
+              "to": "P8",
+              "customers": [
+                "C11",
+                "C15"
+              ],
+              "travel": 31.974686534767812,
+              "load": 17.580450665299004
+            },
+            {
+              "from": "P8",
+              "to": "P8",
+              "customers": [
+                "C6",
+                "C14"
+              ],
+              "travel": 39.86531761470836,
+              "load": 18.904568718404647
+            },
+            {
+              "from": "P8",
+              "to": "P5",
+              "customers": [
+                "C2",
+                "C8"
+              ],
+              "travel": 55.11195145499096,
+              "load": 20.4880220110297
+            },
+            {
+              "from": "P5",
+              "to": "S5",
+              "customers": [
+                "C7",
+                "C3",
+                "C10"
+              ],
+              "travel": 77.1838586266778,
+              "load": 25.885808123376172
+            }
+          ],
+          "cursor": 4,
+          "current_time": 221.09726191175184,
+          "cf_wait": 134.01062392199307,
+          "events": [
+            {
+              "node": "S5",
+              "arrival": 0.0,
+              "departure": 134.01062392199307
+            },
+            {
+              "node": "P8",
+              "arrival": 165.98531045676089,
+              "departure": 165.98531045676089
+            },
+            {
+              "node": "P8",
+              "arrival": 165.98531045676089,
+              "departure": 165.98531045676089
+            },
+            {
+              "node": "P5",
+              "arrival": 221.09726191175184,
+              "departure": 221.09726191175184
+            }
+          ]
+        }
+      }
+    }
+  }
+}

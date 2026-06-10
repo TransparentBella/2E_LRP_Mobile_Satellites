@@ -1,0 +1,16 @@
+{
+  "instance": "C16-S5-P8-seed13",
+  "csns_objective": 5712.222103326744,
+  "config": {
+    "n_cd": 2,
+    "n_ct": 2,
+    "n_cf": 1,
+    "itmax": 10,
+    "hmax": 4,
+    "gmax": 8,
+    "intensity": 10,
+    "parameter_search_repeats": 6,
+    "random_seed": 13
+  },
+  "milp": "skipped for larger instance"
+}
